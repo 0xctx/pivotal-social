@@ -1,0 +1,27 @@
+{
+ "jobs": {
+  "draft": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  },
+  "post": {
+   "every": null,
+   "kind": null,
+   "last_end": null,
+   "last_start": null,
+   "last_status": null,
+   "next_try": null,
+   "reason": null,
+   "waiting": null
+  }
+ },
+ "runs": [],
+ "schema": 1,
+ "updated": "2026-12-18T21:29:11Z"
+}

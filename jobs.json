@@ -1,0 +1,18 @@
+{
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-18T21:29:11Z",
+  "last_status": "ok"
+ },
+ "draft": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "post": {
+  "missing": [
+   "BLUESKY_HANDLE",
+   "BLUESKY_APP_PASSWORD"
+  ]
+ }
+}
