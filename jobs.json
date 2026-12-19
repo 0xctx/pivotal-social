@@ -5,14 +5,30 @@
   "last_status": "ok"
  },
  "draft": {
+  "every": "1d",
+  "kind": "agent",
+  "last_end": "2026-12-19T01:22:45Z",
+  "last_start": "2026-12-19T01:22:33Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
-  ]
+  ],
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+  "run": "50424751227",
+  "waiting": {}
  },
  "post": {
+  "every": "1h",
+  "kind": "script",
+  "last_end": "2026-12-19T01:22:45Z",
+  "last_start": "2026-12-19T01:22:32Z",
+  "last_status": "needs-setup",
   "missing": [
    "BLUESKY_HANDLE",
    "BLUESKY_APP_PASSWORD"
-  ]
+  ],
+  "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+  "run": "50424751227",
+  "waiting": {}
  }
 }

@@ -1,27 +1,70 @@
 {
  "jobs": {
   "draft": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "1d",
+   "kind": "agent",
+   "last_end": "2026-12-19T01:22:45Z",
+   "last_start": "2026-12-19T01:22:33Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "waiting": {}
   },
   "post": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "1h",
+   "kind": "script",
+   "last_end": "2026-12-19T01:22:45Z",
+   "last_start": "2026-12-19T01:22:32Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+   "waiting": {}
   }
  },
- "runs": [],
+ "runs": [
+  {
+   "emitted": 0,
+   "end": "2026-12-19T01:22:33Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "draft",
+   "leg": "draft-1",
+   "merged": null,
+   "model": "coder",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "review": "checker",
+   "rounds": 0,
+   "run": "50424751227",
+   "start": "2026-12-19T01:22:33Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-19T01:22:32Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "post",
+   "leg": "post-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+   "review": null,
+   "rounds": null,
+   "run": "50424751227",
+   "start": "2026-12-19T01:22:32Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  }
+ ],
  "schema": 1,
- "updated": "2026-12-18T21:29:11Z"
+ "updated": "2026-12-19T01:22:45Z"
 }
