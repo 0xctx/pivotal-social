@@ -397,5 +397,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "post-1",
+"job": "post",
+"status": "needs-setup",
+"start": "2026-12-22T16:53:25Z",
+"end": "2026-12-22T16:53:25Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "51115297921",
+"reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
