@@ -13,8 +13,8 @@
   "post": {
    "every": "1h",
    "kind": "script",
-   "last_end": "2026-12-23T17:26:17Z",
-   "last_start": "2026-12-23T17:26:06Z",
+   "last_end": "2026-12-23T23:04:46Z",
+   "last_start": "2026-12-23T23:04:31Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
@@ -546,8 +546,29 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-23T23:04:31Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "post",
+   "leg": "post-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
+   "review": null,
+   "rounds": null,
+   "run": "51459607941",
+   "start": "2026-12-23T23:04:31Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-23T17:26:17Z"
+ "updated": "2026-12-23T23:04:46Z"
 }
