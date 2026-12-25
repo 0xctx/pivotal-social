@@ -20,15 +20,15 @@
  "post": {
   "every": "1h",
   "kind": "script",
-  "last_end": "2026-12-24T23:30:51Z",
-  "last_start": "2026-12-24T23:30:38Z",
+  "last_end": "2026-12-25T06:13:37Z",
+  "last_start": "2026-12-25T06:13:22Z",
   "last_status": "needs-setup",
   "missing": [
    "BLUESKY_HANDLE",
    "BLUESKY_APP_PASSWORD"
   ],
   "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
-  "run": "51686622870",
+  "run": "51737672508",
   "waiting": {}
  }
 }
