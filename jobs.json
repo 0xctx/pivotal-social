@@ -25,8 +25,8 @@
   "defers": 0,
   "every": "1h",
   "kind": "script",
-  "last_end": "2027-01-02T07:47:23Z",
-  "last_start": "2027-01-02T07:47:13Z",
+  "last_end": "2027-01-02T15:24:02Z",
+  "last_start": "2027-01-02T15:23:52Z",
   "last_status": "needs-setup",
   "missing": [
    "BLUESKY_HANDLE",
@@ -34,7 +34,7 @@
   ],
   "next_try": null,
   "reason": "add the secret BLUESKY_HANDLE, BLUESKY_APP_PASSWORD",
-  "run": "53268112714",
+  "run": "53317048493",
   "waiting": {}
  }
 }
